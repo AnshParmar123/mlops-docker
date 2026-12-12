@@ -23,4 +23,4 @@ def health():
 @app.post("/predict")
 def predict(data: Features):
     index = int(model.predict([data.features])[0])
-    return {"prediction": LABELS[index + 5]}  # deliberate bug
+    return {"prediction": LABELS[index]}
